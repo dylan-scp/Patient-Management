@@ -1,0 +1,4 @@
+102,Thang,51,Nam,Covid
+103,Hoang,50,Nam,CumA
+104,Linh,28,Nu,CumA
+105,Quan,52,Nam,Covid
